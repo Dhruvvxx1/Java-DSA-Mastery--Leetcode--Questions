@@ -4,7 +4,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 0 | 2 | 0 | 2 |
+| 0 | 3 | 0 | 3 |
 <!-- stats:end -->
 
 ## Problems
@@ -12,6 +12,7 @@
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List, Math, Recursion | [Java](Medium/0002-add-two-numbers/solution.java) |
 | 0005 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | [Java](Medium/0005-longest-palindromic-substring/solution.java) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle | [Java](Medium/1201-ugly-number-iii/solution.java) |
 <!-- problems:end -->
