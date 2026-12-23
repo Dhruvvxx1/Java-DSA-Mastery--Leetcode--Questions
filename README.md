@@ -4,7 +4,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 1 | 4 | 1 | 6 |
+| 2 | 4 | 1 | 7 |
 <!-- stats:end -->
 
 ## Problems
@@ -16,6 +16,7 @@
 | 0004 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | Array, Binary Search, Divide and Conquer | [Java](Hard/0004-median-of-two-sorted-arrays/solution.java) |
 | 0005 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | [Java](Medium/0005-longest-palindromic-substring/solution.java) |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | [Java](Medium/0189-rotate-array/solution.java) |
+| 0231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Math, Bit Manipulation, Recursion | [Java](Easy/0231-power-of-two/solution.java) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle | [Java](Medium/1201-ugly-number-iii/solution.java) |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Array, Math | [Java](Easy/1295-find-numbers-with-even-number-of-digits/solution.java) |
 <!-- problems:end -->
