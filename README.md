@@ -4,7 +4,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 0 | 4 | 1 | 5 |
+| 1 | 4 | 1 | 6 |
 <!-- stats:end -->
 
 ## Problems
@@ -17,4 +17,5 @@
 | 0005 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | [Java](Medium/0005-longest-palindromic-substring/solution.java) |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | [Java](Medium/0189-rotate-array/solution.java) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle | [Java](Medium/1201-ugly-number-iii/solution.java) |
+| 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Array, Math | [Java](Easy/1295-find-numbers-with-even-number-of-digits/solution.java) |
 <!-- problems:end -->
