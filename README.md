@@ -4,7 +4,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 4 | 1 | 12 |
+| 7 | 5 | 1 | 13 |
 <!-- stats:end -->
 
 ## Problems
@@ -15,6 +15,7 @@
 | 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List, Math, Recursion | [Java](Medium/0002-add-two-numbers/solution.java) |
 | 0004 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | Array, Binary Search, Divide and Conquer | [Java](Hard/0004-median-of-two-sorted-arrays/solution.java) |
 | 0005 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | [Java](Medium/0005-longest-palindromic-substring/solution.java) |
+| 0007 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math | [Java](Medium/0007-reverse-integer/solution.java) |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Math, Two Pointers | [Java](Medium/0189-rotate-array/solution.java) |
 | 0231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Math, Bit Manipulation, Recursion | [Java](Easy/0231-power-of-two/solution.java) |
 | 0326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Math, Recursion | [Java](Easy/0326-power-of-three/solution.java) |
