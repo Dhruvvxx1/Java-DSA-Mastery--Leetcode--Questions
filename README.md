@@ -4,7 +4,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 6 | 4 | 1 | 11 |
+| 7 | 4 | 1 | 12 |
 <!-- stats:end -->
 
 ## Problems
@@ -23,4 +23,5 @@
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | [Java](Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/solution.java) |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Array, Math | [Java](Easy/1295-find-numbers-with-even-number-of-digits/solution.java) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [Java](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/solution.java) |
+| 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [Java](Easy/2520-count-the-digits-that-divide-a-number/solution.java) |
 <!-- problems:end -->
