@@ -4,7 +4,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 8 | 5 | 1 | 14 |
+| 9 | 5 | 1 | 15 |
 <!-- stats:end -->
 
 ## Problems
@@ -24,6 +24,7 @@
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | [Java](Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/solution.java) |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Array, Math | [Java](Easy/1295-find-numbers-with-even-number-of-digits/solution.java) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [Java](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/solution.java) |
+| 1523 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | Easy | Math | [Java](Easy/1523-count-odd-numbers-in-an-interval-range/solution.java) |
 | 2413 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | Easy | Math, Number Theory | [Java](Easy/2413-smallest-even-multiple/solution.java) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [Java](Easy/2520-count-the-digits-that-divide-a-number/solution.java) |
 <!-- problems:end -->
