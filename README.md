@@ -4,7 +4,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 9 | 5 | 1 | 15 |
+| 10 | 5 | 1 | 16 |
 <!-- stats:end -->
 
 ## Problems
@@ -26,5 +26,6 @@
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [Java](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/solution.java) |
 | 1523 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | Easy | Math | [Java](Easy/1523-count-odd-numbers-in-an-interval-range/solution.java) |
 | 2413 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | Easy | Math, Number Theory | [Java](Easy/2413-smallest-even-multiple/solution.java) |
+| 2427 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/) | Easy | Math, Enumeration, Number Theory, Euclidean Algorithm, Greatest Common Divisor | [Java](Easy/2427-number-of-common-factors/solution.java) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [Java](Easy/2520-count-the-digits-that-divide-a-number/solution.java) |
 <!-- problems:end -->
